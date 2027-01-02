@@ -22,5 +22,6 @@ app.use("/api/v1/health", healthRoutes);
 app.use('/api/v1/auth', authRoutes);
 app.use(notFound);
 app.use(errorHandler);
+app.set('trust proxy', 1);
 
 export default app;

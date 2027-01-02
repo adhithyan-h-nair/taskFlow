@@ -7,5 +7,6 @@ export const env = {
     mongoUri: process.env.MONGODB_URI,
     clientUrl: process.env.CLIENT_URL,
     jwtAccessSecret: process.env.JWT_ACCESS_SECRET,
-    jwtAccessExpires: process.env.JWT_ACCESS_EXPIRES || '15m'
+    jwtAccessExpires: process.env.JWT_ACCESS_EXPIRES || '15m',
+    refreshTokenDays: Number(process.env.REFRESH_TOKEN_DAYS) || 7,
 }
